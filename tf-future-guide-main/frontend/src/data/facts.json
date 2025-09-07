@@ -1,0 +1,77 @@
+[
+    {
+      "id": 1,
+      "fact": "South Africa has the largest telescope in the southern hemisphere - the MeerKAT radio telescope in the Karoo.",
+      "category": "Astronomy"
+    },
+    {
+      "id": 2,
+      "fact": "SA produces about 80% of Africa's solar panels through companies like ART Solar.",
+      "category": "Renewable Energy"
+    },
+    {
+      "id": 3,
+      "fact": "The first human heart transplant was performed in Cape Town by Dr. Christiaan Barnard in 1967.",
+      "category": "Medical Science"
+    },
+    {
+      "id": 4,
+      "fact": "South Africa has the world's deepest mine - Mponeng Gold Mine extends 4km below surface.",
+      "category": "Engineering"
+    },
+    {
+      "id": 5,
+      "fact": "SA's Square Kilometre Array (SKA) will be the world's largest radio telescope when completed.",
+      "category": "Astronomy"
+    },
+    {
+      "id": 6,
+      "fact": "The CSIR developed the first digital laser in 2013, revolutionizing laser technology.",
+      "category": "Physics"
+    },
+    {
+      "id": 7,
+      "fact": "South Africa has the 4th highest number of women in engineering globally (28%).",
+      "category": "Engineering"
+    },
+    {
+      "id": 8,
+      "fact": "SA tech startup JUMO provides financial services to over 15 million Africans using AI.",
+      "category": "Technology"
+    },
+    {
+      "id": 9,
+      "fact": "The Council for Scientific and Industrial Research (CSIR) employs over 3,000 researchers.",
+      "category": "Research"
+    },
+    {
+      "id": 10,
+      "fact": "South African engineers developed the first fuel-from-algae plant in 2016.",
+      "category": "Biotechnology"
+    },
+    {
+      "id": 11,
+      "fact": "UCT's AI Research Group is a global leader in machine learning applications for Africa.",
+      "category": "Artificial Intelligence"
+    },
+    {
+      "id": 12,
+      "fact": "SA has the most advanced HIV vaccine research program in the world.",
+      "category": "Medical Research"
+    },
+    {
+      "id": 13,
+      "fact": "The South African National Space Agency (SANSA) launches satellites for Earth observation.",
+      "category": "Space Technology"
+    },
+    {
+      "id": 14,
+      "fact": "SA mathematicians developed advanced algorithms used in global financial markets.",
+      "category": "Mathematics"
+    },
+    {
+      "id": 15,
+      "fact": "The CSIR's titanium powder manufacturing is revolutionizing 3D printing worldwide.",
+      "category": "Materials Science"
+    }
+  ]

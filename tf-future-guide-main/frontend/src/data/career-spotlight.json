@@ -1,0 +1,39 @@
+{
+    "featuredCareers": [
+      {
+        "id": 2,
+        "title": "Data Scientist",
+        "field": "Information Technology",
+        "description": "With South Africa's growing digital economy, data scientists are crucial for analyzing trends in finance, healthcare, and telecommunications. Major banks like Absa and Standard Bank are actively hiring.",
+        "skills": ["Python", "Machine Learning", "SQL", "Data Visualization"],
+        "average_salary": "R450,000 - R900,000",
+        "job_growth": "35% annually",
+        "companies": ["Discovery Health", "Nedbank", "MTN", "BankservAfrica"],
+        "image": "data-scientist.jpg"
+      },
+      {
+        "id": 5,
+        "title": "Renewable Energy Engineer",
+        "field": "Engineering",
+        "description": "South Africa's energy crisis has created huge demand for experts in solar and wind energy solutions. Engineers are needed for projects like the Redstone Solar Thermal Power Plant.",
+        "skills": ["PV System Design", "Energy Storage", "Project Management"],
+        "average_salary": "R400,000 - R800,000",
+        "job_growth": "60% (2022-2030)",
+        "companies": ["Scatec", "Mainstream Renewable Power", "Enel Green Power"],
+        "image": "renewable-engineer.jpg"
+      },
+      {
+        "id": 14,
+        "title": "Blockchain Developer",
+        "field": "Information Technology",
+        "description": "Johannesburg is emerging as Africa's blockchain hub. Developers build secure systems for fintech companies and help modernize SA's financial infrastructure.",
+        "skills": ["Solidity", "Smart Contracts", "Cryptography"],
+        "average_salary": "R500,000 - R1,200,000",
+        "job_growth": "65% annually",
+        "companies": ["Luno", "VALR", "Bankymoon", "SALT"],
+        "image": "blockchain-dev.jpg"
+      }
+    ],
+    "rotationInterval": 5000,
+    "defaultImage": "stem-career-default.jpg"
+  }

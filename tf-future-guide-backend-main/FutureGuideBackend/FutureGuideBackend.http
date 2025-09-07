@@ -1,0 +1,6 @@
+@FutureGuideBackend_HostAddress = http://localhost:5022
+
+GET {{FutureGuideBackend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

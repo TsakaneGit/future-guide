@@ -1,0 +1,55 @@
+.career-card {
+    max-width: 20rem;
+    width: 17.5rem;
+    background-color: white;
+    border-radius: 1rem;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    padding: 1.5rem;
+    text-align: center;
+    margin-right: 0.75rem;
+    margin-top: 1.25rem;
+    transition: all 0.3s ease;
+    height: 24rem;
+  
+    &:hover {
+      box-shadow: 3px 1px 20px 6px #155DFC;
+      transform: scale(1.05);
+    }
+  
+    .card-title {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+      color: #155DFC;
+      text-decoration: underline;
+    }
+  
+    .card-description {
+      font-size: 0.875rem;
+      color: #4a5568;
+      margin-bottom: 1rem;
+      text-align: left;
+    }
+  
+    .card-details {
+      font-size: 0.875rem;
+      margin-bottom: 0.75rem;
+      text-align: left;
+  
+      .skills-heading {
+        font-weight: 600;
+        margin-bottom: 1.25rem;
+      }
+  
+      .skills-list {
+        display: block;
+        margin-bottom: 0.75rem;
+      }
+  
+      .salary,
+      .demand {
+        display: block;
+        font-weight: 600;
+      }
+    }
+  }

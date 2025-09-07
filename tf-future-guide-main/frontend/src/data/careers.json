@@ -1,0 +1,167 @@
+[
+    {
+      "id": 1,
+      "title": "Software Developer",
+      "field": "Information Technology",
+      "description": "Designs and develops software applications and systems. With South Africa's growing tech sector, demand has increased by 40% in the last 5 years.",
+      "skills": ["Python", "JavaScript", "Problem Solving", "Agile Development"],
+      "average_salary": "R350,000 - R700,000",
+      "education": ["Diploma in IT", "BSc Computer Science", "Bootcamps"],
+      "job_growth": "40% (2020-2025)",
+      "companies": ["JUMO", "Takealot", "Amazon Web Services SA", "Vodacom"]
+    },
+    {
+      "id": 2,
+      "title": "Data Scientist",
+      "field": "Information Technology",
+      "description": "Uses statistical analysis and machine learning to extract insights from data. Critical for South Africa's financial and telecom sectors.",
+      "skills": ["Python", "R", "SQL", "Machine Learning", "Data Visualization"],
+      "average_salary": "R450,000 - R900,000",
+      "education": ["BSc Statistics/Mathematics", "MSc Data Science"],
+      "job_growth": "35% annually",
+      "companies": ["BankservAfrica", "Discovery Health", "Nedbank", "MTN"]
+    },
+    {
+      "id": 3,
+      "title": "Renewable Energy Engineer",
+      "field": "Engineering",
+      "description": "Designs and implements solar/wind energy solutions. Crucial for South Africa's energy transition and load shedding challenges.",
+      "skills": ["PV System Design", "Energy Storage", "Project Management"],
+      "average_salary": "R400,000 - R800,000",
+      "education": ["BEng Electrical/Mechanical", "Renewable Energy Certifications"],
+      "job_growth": "60% (2022-2030)",
+      "companies": ["Scatec", "Mainstream Renewable Power", "Enel Green Power"]
+    },
+    {
+      "id": 4,
+      "title": "Biotechnologist",
+      "field": "Life Sciences",
+      "description": "Develops biological products and processes. Growing field in SA's pharmaceutical and agricultural sectors.",
+      "skills": ["PCR Techniques", "Cell Culture", "Data Analysis"],
+      "average_salary": "R300,000 - R600,000",
+      "education": ["BSc Biotechnology", "MSc Molecular Biology"],
+      "job_growth": "25% by 2025",
+      "companies": ["Aspen Pharmacare", "Biovac", "CSIR Biosciences"]
+    },
+    {
+      "id": 5,
+      "title": "GIS Specialist",
+      "field": "Geospatial Sciences",
+      "description": "Analyzes spatial data for urban planning, agriculture, and disaster management. Essential for SA's development projects.",
+      "skills": ["ArcGIS", "QGIS", "Remote Sensing", "Python"],
+      "average_salary": "R320,000 - R650,000",
+      "education": ["BSc Geography/GIS", "Geoinformatics Diploma"],
+      "job_growth": "30% (2021-2026)",
+      "companies": ["AfriGIS", "SANSA", "Council for Scientific and Industrial Research"]
+    },
+    {
+      "id": 6,
+      "title": "Mechatronics Engineer",
+      "field": "Engineering",
+      "description": "Combines mechanical, electronic and software engineering. Key for SA's manufacturing automation.",
+      "skills": ["Robotics", "PLC Programming", "CAD Design"],
+      "average_salary": "R380,000 - R750,000",
+      "education": ["BEng Mechatronics"],
+      "job_growth": "45% in automotive sector",
+      "companies": ["BMW SA", "Toyota SA", "Denel Dynamics"]
+    },
+    {
+      "id": 7,
+      "title": "Environmental Scientist",
+      "field": "Environmental Sciences",
+      "description": "Addresses environmental challenges like water scarcity and pollution. Critical for sustainable development in SA.",
+      "skills": ["Environmental Impact Assessments", "Data Analysis", "GIS"],
+      "average_salary": "R280,000 - R550,000",
+      "education": ["BSc Environmental Science", "MSc Hydrology"],
+      "job_growth": "28% by 2025",
+      "companies": ["SANBI", "Department of Environment", "WSP Africa"]
+    },
+    {
+      "id": 8,
+      "title": "Cybersecurity Analyst",
+      "field": "Information Technology",
+      "description": "Protects organizations from digital attacks. SA experiences 577 malware attacks/hour (Interpol 2023 report).",
+      "skills": ["Ethical Hacking", "SIEM Tools", "Risk Assessment"],
+      "average_salary": "R420,000 - R850,000",
+      "education": ["BSc IT Security", "CEH Certification"],
+      "job_growth": "50% annually",
+      "companies": ["Liquid Cyber Security", "Dimension Data", "Telkom Cybersecurity"]
+    },
+    {
+      "id": 9,
+      "title": "Industrial Psychologist",
+      "field": "Behavioral Sciences",
+      "description": "Applies psychology to workplace challenges. Growing demand in SA's corporate sector.",
+      "skills": ["Statistical Analysis", "Organizational Development", "Assessment"],
+      "average_salary": "R350,000 - R700,000",
+      "education": ["BA Industrial Psychology", "MCom People Management"],
+      "job_growth": "22% by 2026",
+      "companies": ["JvR Africa Group", "SABPP", "Talent Insight"]
+    },
+    {
+      "id": 10,
+      "title": "Aerospace Engineer",
+      "field": "Engineering",
+      "description": "Designs aircraft and spacecraft. SA has growing aerospace sector with satellite programs.",
+      "skills": ["Aerodynamics", "CAD", "Systems Engineering"],
+      "average_salary": "R450,000 - R900,000",
+      "education": ["BEng Aeronautical"],
+      "job_growth": "15% in defense sector",
+      "companies": ["Denel Aviation", "CSIR Defence", "Aerosud"]
+    },
+    {
+      "id": 11,
+      "title": "Agricultural Technologist",
+      "field": "Agricultural Sciences",
+      "description": "Develops sustainable farming techniques. Vital for SA's food security and exports.",
+      "skills": ["Precision Agriculture", "Soil Analysis", "GIS"],
+      "average_salary": "R250,000 - R500,000",
+      "education": ["BSc Agriculture", "Diploma in Agronomy"],
+      "job_growth": "20% by 2025",
+      "companies": ["SASRI", "ARC", "Syngenta SA"]
+    },
+    {
+      "id": 12,
+      "title": "Telecommunications Engineer",
+      "field": "Engineering",
+      "description": "Designs and maintains communication networks. Critical for SA's digital expansion.",
+      "skills": ["5G Technologies", "Fiber Optics", "Network Security"],
+      "average_salary": "R380,000 - R720,000",
+      "education": ["BEng Electrical/Electronic"],
+      "job_growth": "30% (2023-2028)",
+      "companies": ["MTN", "Vodacom", "Telkom", "Rain"]
+    },
+    {
+      "id": 13,
+      "title": "Marine Biologist",
+      "field": "Marine Sciences",
+      "description": "Studies ocean ecosystems. Important for SA's coastal economy and conservation.",
+      "skills": ["SCUBA Certification", "Species Identification", "Data Collection"],
+      "average_salary": "R280,000 - R550,000",
+      "education": ["BSc Marine Biology", "MSc Oceanography"],
+      "job_growth": "18% by 2027",
+      "companies": ["SAIAB", "Department of Environment", "Oceana Group"]
+    },
+    {
+      "id": 14,
+      "title": "Blockchain Developer",
+      "field": "Information Technology",
+      "description": "Builds decentralized applications. Emerging field in SA's fintech sector.",
+      "skills": ["Solidity", "Smart Contracts", "Cryptography"],
+      "average_salary": "R500,000 - R1,200,000",
+      "education": ["Computer Science Degree", "Blockchain Certifications"],
+      "job_growth": "65% annually",
+      "companies": ["Luno", "VALR", "Bankymoon"]
+    },
+    {
+      "id": 15,
+      "title": "Quantitative Analyst",
+      "field": "Mathematics",
+      "description": "Develops financial models using mathematics. High demand in SA's banking sector.",
+      "skills": ["Advanced Statistics", "Python/R", "Financial Modeling"],
+      "average_salary": "R600,000 - R1,500,000",
+      "education": ["BSc Mathematics/Physics", "MSc Financial Engineering"],
+      "job_growth": "35% by 2025",
+      "companies": ["Standard Bank", "Investec", "Allan Gray"]
+    }
+  ]

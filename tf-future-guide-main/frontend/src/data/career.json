@@ -1,0 +1,31 @@
+[
+  {
+    "id": 1,
+    "title": "Frontend Developer",
+    "company": "TechNova",
+    "location": "Remote",
+    "description": "Work with cutting-edge tech to build engaging user interfaces.",
+    "imageUrl": "images/frontend.jpg",
+    "link": "/careers"
+  },
+  {
+    "id": 2,
+    "title": "Data Analyst",
+    "company": "Insight Corp",
+    "location": "New York, NY",
+    "description": "Analyze data trends to influence strategic decisions.",
+    "imageUrl": "images/data.jpg",
+    "link": "/careers"
+  },
+  {
+    "id": 3,
+    "title": "Cybersecurity Engineer",
+    "company": "SecureNet",
+    "location": "Hybrid - San Francisco",
+    "description": "Protect systems and networks against cyber threats.",
+    "imageUrl": "images/security.jpg",
+    "link":"/careers"
+  }
+]
+
+

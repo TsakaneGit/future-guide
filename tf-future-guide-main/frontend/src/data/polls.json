@@ -1,0 +1,42 @@
+{
+  "career_interest": {
+    "question": "Which tech career path interests you the most?",
+    "options": [
+      { "id": 1, "label": "Software Developer", "votes": 20 },
+      { "id": 2, "label": "UI/UX Designer", "votes": 12 },
+      { "id": 3, "label": "DevOps Engineer", "votes": 9 }
+    ]
+  },
+  "engineering_interest": {
+    "question": "Which career path in Engineering interests you the most?",
+    "options": [
+      { "id": 1, "label": "Mechanical", "votes": 11 },
+      { "id": 2, "label": "Electrical", "votes": 8 },
+      { "id": 3, "label": "Civil", "votes": 5 }
+    ]
+  },
+  "data_skills": {
+    "question": "What's the most important skill for a Data Scientist?",
+    "options": [
+      { "id": 1, "label": "Statistics", "votes": 14 },
+      { "id": 2, "label": "Python", "votes": 17 },
+      { "id": 3, "label": "Data Visualization", "votes": 13 }
+    ]
+  },
+  "tech_job_day": {
+    "question": "Which tech job would you like to try for a day?",
+    "options": [
+      { "id": 1, "label": "AI Engineer", "votes": 10 },
+      { "id": 2, "label": "Ethical Hacker", "votes": 15 },
+      { "id": 3, "label": "Product Manager", "votes": 7 }
+    ]
+  },
+  "learning_resource": {
+    "question": "What's your favorite STEM learning resource?",
+    "options": [
+      { "id": 1, "label": "YouTube", "votes": 22 },
+      { "id": 2, "label": "Khan Academy", "votes": 18 },
+      { "id": 3, "label": "Coursera", "votes": 16 }
+    ]
+  }
+}

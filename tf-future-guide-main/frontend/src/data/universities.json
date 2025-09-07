@@ -1,0 +1,229 @@
+[
+    {
+      "id": 1,
+      "name": "University of Cape Town",
+      "location": "Western Cape",
+      "ranking": "#1 in Africa (QS 2023)",
+      "stem_programs": [
+        "BSc Computer Science",
+        "BEng Electrical Engineering",
+        "BSc Data Science",
+        "BSc Astrophysics",
+        "BSc Oceanography"
+      ],
+      "stem_research": [
+        "African Institute for Mathematical Sciences",
+        "Astrophysics and Cosmology Unit",
+        "AI Research Group"
+      ],
+      "website": "https://www.uct.ac.za",
+      "admission": {
+        "aps": 42,
+        "fees": "R60,000 - R90,000/year"
+      }
+    },
+    {
+      "id": 2,
+      "name": "University of the Witwatersrand",
+      "location": "Gauteng",
+      "ranking": "#2 in Africa (QS 2023)",
+      "stem_programs": [
+        "BSc Mechanical Engineering",
+        "BSc Actuarial Science",
+        "BSc Biomedical Engineering",
+        "BEng Mining Engineering",
+        "BSc Genetics"
+      ],
+      "stem_research": [
+        "Mining Engineering Research",
+        "Centre for Biomedical TB Research",
+        "Molecular Sciences Institute"
+      ],
+      "website": "https://www.wits.ac.za",
+      "admission": {
+        "aps": 40,
+        "fees": "R55,000 - R85,000/year"
+      }
+    },
+    {
+      "id": 3,
+      "name": "Stellenbosch University",
+      "location": "Western Cape",
+      "ranking": "#3 in Africa (QS 2023)",
+      "stem_programs": [
+        "BEng Mechatronics",
+        "BSc Viticulture",
+        "BSc Agricultural Sciences",
+        "BSc Mathematical Sciences",
+        "BEng Chemical Engineering"
+      ],
+      "stem_research": [
+        "Centre for Renewable Energy Studies",
+        "African Institute for STEM",
+        "Water Research Center"
+      ],
+      "website": "https://www.sun.ac.za",
+      "admission": {
+        "aps": 38,
+        "fees": "R50,000 - R75,000/year"
+      }
+    },
+    {
+      "id": 4,
+      "name": "University of Pretoria",
+      "location": "Gauteng",
+      "ranking": "Top 5 in Africa",
+      "stem_programs": [
+        "BEng Aeronautical Engineering",
+        "BSc Veterinary Science",
+        "BSc Food Science",
+        "BEng Industrial Engineering",
+        "BSc Microbiology"
+      ],
+      "stem_research": [
+        "Institute for Sustainable Malaria Control",
+        "Future Africa Research Institute",
+        "Hugo Lambrechts Music Centre"
+      ],
+      "website": "https://www.up.ac.za",
+      "admission": {
+        "aps": 36,
+        "fees": "R45,000 - R70,000/year"
+      }
+    },
+    {
+      "id": 5,
+      "name": "Durban University of Technology",
+      "location": "KwaZulu-Natal",
+      "ranking": "Top 10 in SA for Tech",
+      "stem_programs": [
+        "NDip: Chemical Engineering",
+        "BTech: Radiography",
+        "NDip: Civil Engineering",
+        "BTech: Biomedical Technology",
+        "NDip: Analytical Chemistry"
+      ],
+      "stem_research": [
+        "Marine Technology Station",
+        "Institute for Water and Wastewater Technology"
+      ],
+      "website": "https://www.dut.ac.za",
+      "admission": {
+        "aps": 30,
+        "fees": "R35,000 - R55,000/year"
+      }
+    },
+    {
+      "id": 6,
+      "name": "Tshwane University of Technology",
+      "location": "Gauteng",
+      "ranking": "Largest residential university",
+      "stem_programs": [
+        "NDip: Electrical Engineering",
+        "BTech: Industrial Engineering",
+        "NDip: Environmental Health",
+        "BTech: Computer Systems",
+        "NDip: Biotechnology"
+      ],
+      "stem_research": [
+        "Satellite Technology Research",
+        "Energy Technology Station"
+      ],
+      "website": "https://www.tut.ac.za",
+      "admission": {
+        "aps": 28,
+        "fees": "R30,000 - R50,000/year"
+      }
+    },
+    {
+      "id": 7,
+      "name": "North-West University",
+      "location": "North West",
+      "ranking": "Top 5 research university",
+      "stem_programs": [
+        "BSc Physics with Electronics",
+        "BEng Nuclear Engineering",
+        "BSc Environmental Sciences",
+        "BSc Actuarial Science",
+        "BSc Biochemistry"
+      ],
+      "stem_research": [
+        "Centre for Space Research",
+        "Water Research Group",
+        "Material Science Innovation"
+      ],
+      "website": "https://www.nwu.ac.za",
+      "admission": {
+        "aps": 34,
+        "fees": "R40,000 - R65,000/year"
+      }
+    },
+    {
+      "id": 8,
+      "name": "Cape Peninsula University of Technology",
+      "location": "Western Cape",
+      "ranking": "Top TVET institution",
+      "stem_programs": [
+        "NDip: Mechanical Engineering",
+        "BTech: Surveying",
+        "NDip: Marine Engineering",
+        "BTech: Chemical Engineering",
+        "NDip: Agricultural Management"
+      ],
+      "stem_research": [
+        "Energy Institute",
+        "Centre for Water and Sanitation Research"
+      ],
+      "website": "https://www.cput.ac.za",
+      "admission": {
+        "aps": 30,
+        "fees": "R35,000 - R60,000/year"
+      }
+    },
+    {
+      "id": 9,
+      "name": "University of Johannesburg",
+      "location": "Gauteng",
+      "ranking": "Top young university",
+      "stem_programs": [
+        "BEng Metallurgy",
+        "BSc Nanotechnology",
+        "BEng Industrial Engineering",
+        "BSc Astrophysics",
+        "BSc Genetics"
+      ],
+      "stem_research": [
+        "Institute for Intelligent Systems",
+        "Centre for Nanomaterials Science",
+        "Process Energy Environmental Station"
+      ],
+      "website": "https://www.uj.ac.za",
+      "admission": {
+        "aps": 36,
+        "fees": "R45,000 - R75,000/year"
+      }
+    },
+    {
+      "id": 10,
+      "name": "Nelson Mandela University",
+      "location": "Eastern Cape",
+      "ranking": "Top coastal university",
+      "stem_programs": [
+        "BSc Marine Biology",
+        "BEng Mechatronics",
+        "BSc Oceanography",
+        "BSc Environmental Science",
+        "BEng Civil Engineering"
+      ],
+      "stem_research": [
+        "Institute for Coastal and Marine Research",
+        "Renewable Energy Studies",
+        "Marine Robotics Lab"
+      ],
+      "website": "https://www.mandela.ac.za",
+      "admission": {
+        "aps": 34,
+        "fees": "R40,000 - R70,000/year"
+      }
+    }
+  ]

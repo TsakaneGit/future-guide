@@ -1,0 +1,10 @@
+# Node.js
+client/node_modules/
+client/build/
+
+# .NET
+server/bin/
+server/obj/
+
+# General
+.env

@@ -1,0 +1,188 @@
+/* Spotlight Careers Section */
+.spotlight-careers {
+  padding: 5rem 5%;
+  background-color: #f1f5f9;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.spotlight-careers::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%234361ee' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+
+.spotlight-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  color: var(--text-dark);
+  position: relative;
+  display: inline-block;
+}
+
+.spotlight-title::after {
+  content: "";
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 4px;
+  background: var(--accent-color);
+  border-radius: 2px;
+}
+
+.spotlight-careers {
+  padding: 60px 20px;
+  background-color: #f9fafb;
+  text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.spotlight-title {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #111827;
+}
+
+.careers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* Career Card Enhancements - Fixed Version */
+.career-card {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: left;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  will-change: transform, box-shadow;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  z-index: 1;
+}
+
+.career-card::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle at center, rgba(6, 213, 205, 0.1), transparent 70%);
+  transform: scale(0);
+  transition: transform 0.4s ease-out;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.career-card:hover::before {
+  transform: scale(1);
+}
+
+.career-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1);
+}
+
+/* Image Container - Fixed Version */
+.career-image-container {
+  width: 100%;
+  height: 180px;
+  overflow: hidden;
+  border-radius: 6px;
+  margin-bottom: 15px;
+  position: relative;
+  z-index: 1;
+}
+
+/* Image Container and Image */
+.career-image-container {
+  width: 100%;
+  height: 180px;
+  overflow: hidden;
+  border-radius: 6px;
+  margin-bottom: 15px;
+}
+
+.career-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.career-card:hover .career-image {
+  transform: scale(1.05);
+}
+
+/* Content and Text */
+.company {
+  font-size: 0.9rem;
+  color: #6b7280;
+  margin-bottom: 8px;
+}
+
+.description {
+  font-size: 0.95rem;
+  color: #374151;
+  margin-bottom: 12px;
+}
+
+/* Button Styles - Fixed Version */
+.apply-btn {
+  background-color: #4361EE;
+  color: #ffffff;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+  display: inline-block;
+  width: auto;
+  text-align: center;
+  text-decoration: none;
+  margin-top: auto;
+  position: relative;
+  z-index: 2;
+}
+
+.apply-btn:hover {
+  background-color: #4CC9F0;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 127, 255, 0.3);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .spotlight-title {
+    font-size: 2rem;
+  }
+
+  .careers-grid {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+  }
+
+  .career-image-container {
+    height: 180px;
+  }
+}

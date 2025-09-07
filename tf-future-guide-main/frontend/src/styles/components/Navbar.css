@@ -1,0 +1,224 @@
+/* === Navbar Styles === */
+:root {
+  --primary-color: #4361ee;
+  --accent-color: #4cc9f0;
+  --text-dark: #1e1e1e;
+  --text-light: #f4f4f4;
+}
+
+/* === Navbar Styles === */
+.navbar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1.2rem 6%;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.95), rgba(245, 245, 245, 0.85));
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  transition: background 0.4s ease, box-shadow 0.4s ease, padding 0.3s ease;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+}
+
+/* Scroll state */
+.navbar.scrolled {
+  padding: 0.9rem 6%;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.97), rgba(240, 240, 240, 0.9));
+}
+
+/* === Container (for layout control) === */
+.nav-container {
+  width: 100%;
+  max-width: 1400px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+/* === Logo Styling === */
+.logo {
+  font-size: 2.1rem;
+  font-weight: 800;
+  color: var(--primary-color);
+  transition: all 0.3s ease;
+  position: relative;
+  display: flex;
+  align-items: center;
+  letter-spacing: -0.5px;
+  user-select: none;
+  z-index: 2;
+}
+
+.logo::before {
+  content: "";
+  position: absolute;
+  height: 12px;
+  width: 12px;
+  background: radial-gradient(circle at center, var(--accent-color), var(--primary-color));
+  border-radius: 50%;
+  left: -18px;
+  top: 50%;
+  transform: translateY(-50%);
+  animation: pulse 2.5s infinite ease-in-out;
+}
+
+.logo:hover {
+  transform: translateY(-2px) scale(2);
+  text-shadow: 0 6px 18px rgba(67, 97, 238, 0.25);
+}
+
+/* === Navigation Links === */
+.nav-links {
+  display: flex;
+  gap: 2.8rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  position: static; 
+  transform: none;  
+  flex: 1;
+  justify-content: center;
+}
+
+
+.nav-links li {
+  position: relative;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  font-weight: 600;
+  color: var(--text-dark);
+  transition: color 0.3s ease, text-shadow 0.3s ease;
+  padding: 0.5rem 0;
+  position: relative;
+  font-size: 1.075rem;
+  letter-spacing: 0.2px;
+}
+
+.nav-links li a::after {
+  content: "";
+  position: absolute;
+  bottom: -5px;
+  left: 50%;
+  transform: translateX(-50%);
+  height: 2px;
+  width: 0%;
+  background: linear-gradient(90deg, var(--primary-color), var(--accent-color));
+  border-radius: 2px;
+  transition: width 0.4s ease-in-out;
+}
+
+.nav-links li a:hover {
+  color: var(--primary-color);
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.nav-links li a:hover::after,
+.nav-links li a.active::after {
+  width: 100%;
+}
+
+.nav-links li a.active {
+  color: var(--primary-color);
+}
+
+/* === Pulse Animation for Logo Dot === */
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1) translateY(-50%);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.4) translateY(-50%);
+    opacity: 0.5;
+  }
+}
+
+/* === Dark Mode Support === */
+@media (prefers-color-scheme: dark) {
+  .navbar {
+    background: rgba(18, 18, 18, 0.8);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    box-shadow: 0 2px 8px rgba(255, 255, 255, 0.03);
+  }
+
+  .logo {
+    color: var(--accent-color);
+  }
+
+  .nav-links li a {
+    color: var(--text-light);
+  }
+
+  .nav-links li a:hover {
+    color: var(--accent-color);
+  }
+}
+
+/* === Responsive Placeholder (optional) === */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none; /* Add responsive menu logic later */
+  }
+}
+
+/* === Menu Toggle Button === */
+.menu-toggle {
+  display: none; /* hidden by default */
+}
+
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: white;
+    flex-direction: column;
+    align-items: center;
+    display: none;
+    gap: 1.5rem;
+    padding: 1.2rem 0;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+    z-index: 1;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .hamburger {
+    width: 24px;
+    height: 2px;
+    background-color: var(--primary-color);
+    display: block;
+    position: relative;
+  }
+
+  .hamburger::before,
+  .hamburger::after {
+    content: '';
+    position: absolute;
+    width: 24px;
+    height: 2px;
+    background-color: var(--primary-color);
+    transition: transform 0.3s ease;
+  }
+
+  .hamburger::before {
+    top: -8px;
+  }
+
+  .hamburger::after {
+    top: 8px;
+  }
+}

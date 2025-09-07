@@ -1,0 +1,81 @@
+{
+    "questions": [
+      {
+        "id": 1,
+        "question": "Which of these activities appeals to you most?",
+        "options": [
+          {"text": "Solving complex math problems", "score": {"Mathematics": 3, "Engineering": 1}},
+          {"text": "Building or fixing mechanical things", "score": {"Engineering": 3, "IT": 1}},
+          {"text": "Analyzing data patterns", "score": {"Data Science": 3, "Mathematics": 2}},
+          {"text": "Programming computers", "score": {"IT": 3, "Data Science": 2}}
+        ]
+      },
+      {
+        "id": 2,
+        "question": "What's your preferred work environment?",
+        "options": [
+          {"text": "Research lab", "score": {"Science": 3, "Engineering": 1}},
+          {"text": "Office with computer", "score": {"IT": 3, "Data Science": 2}},
+          {"text": "Outdoors/field work", "score": {"Environmental": 3, "Agriculture": 2}},
+          {"text": "Industrial setting", "score": {"Engineering": 3, "Technology": 2}}
+        ]
+      },
+      {
+        "id": 3,
+        "question": "Which school subject do you enjoy most?",
+        "options": [
+          {"text": "Mathematics", "score": {"Mathematics": 3, "Engineering": 2}},
+          {"text": "Physical Sciences", "score": {"Engineering": 3, "Science": 2}},
+          {"text": "Life Sciences", "score": {"Biology": 3, "Environmental": 2}},
+          {"text": "Computer Applications", "score": {"IT": 3, "Data Science": 2}}
+        ]
+      },
+      {
+        "id": 4,
+        "question": "What type of problems interest you?",
+        "options": [
+          {"text": "Climate change solutions", "score": {"Environmental": 3, "Science": 2}},
+          {"text": "Developing new technologies", "score": {"Engineering": 3, "IT": 2}},
+          {"text": "Medical/health challenges", "score": {"Biomedical": 3, "Biology": 2}},
+          {"text": "Business/efficiency problems", "score": {"Data Science": 3, "Mathematics": 2}}
+        ]
+      },
+      {
+        "id": 5,
+        "question": "How do you approach challenges?",
+        "options": [
+          {"text": "Theoretical analysis", "score": {"Mathematics": 3, "Science": 2}},
+          {"text": "Hands-on experimentation", "score": {"Engineering": 3, "Technology": 2}},
+          {"text": "Data-driven decisions", "score": {"Data Science": 3, "IT": 2}},
+          {"text": "Creative brainstorming", "score": {"Design": 3, "Innovation": 2}}
+        ]
+      }
+    ],
+    "results": [
+      {
+        "field": "Information Technology",
+        "description": "You enjoy logical problem-solving and technology. Consider careers like Software Developer, Cybersecurity Specialist, or Cloud Architect.",
+        "careers": [1, 2, 6, 10, 14]
+      },
+      {
+        "field": "Engineering",
+        "description": "You're practical and innovative. Explore Mechanical, Electrical, or Mechatronics Engineering.",
+        "careers": [3, 4, 5, 6, 10, 12]
+      },
+      {
+        "field": "Data Science",
+        "description": "You love finding patterns in data. Data Scientist, Actuary, or Quantitative Analyst could be great fits.",
+        "careers": [2, 8, 15]
+      },
+      {
+        "field": "Environmental Sciences",
+        "description": "You care about sustainability. Look into Environmental Science, Renewable Energy, or Agricultural Technology.",
+        "careers": [7, 11, 13]
+      },
+      {
+        "field": "Life Sciences",
+        "description": "You're fascinated by living systems. Consider Biotechnology, Biomedical Engineering, or Marine Biology.",
+        "careers": [4, 9, 13]
+      }
+    ]
+  }
